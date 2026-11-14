@@ -1,7 +1,17 @@
 package extension.util;
 
+/**
+ * The {@code Strings} enum.
+ */
 public enum Strings {;
 
+    /**
+     * Returns the result of {@code split}.
+     *
+     * @param string the string
+     * @param delimiter the delimiter
+     * @return the result
+     */
     public static String[] split(final String string, final char delimiter) {
         final var parts = new String[string.length() + 1];
 
